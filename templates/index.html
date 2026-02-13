@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>چت‌بات مالی - گوشاگران چکامه</title>
+
+  <!-- Font (nice Persian). If offline, it will fall back to system fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">AI</div>
+        <div class="brand-text">
+          <div class="title">چت‌بات مالی</div>
+          <div class="subtitle">این چت‌بات توسط شرکت فنی و مهندسی گوشاگران چکامه به مدیریت مهندس پوریا کوهزاده ساخته شده است</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="btn-new" class="btn btn-ghost" title="گفتگوی جدید">گفتگوی جدید</button>
+        <button id="btn-clear" class="btn btn-ghost" title="پاک کردن تاریخچه">پاک کردن</button>
+      </div>
+    </header>
+
+    <main class="chat-area">
+      <div id="chat" class="chat"></div>
+
+      <div id="typing" class="typing hidden">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="typing-text">در حال پاسخ…</span>
+      </div>
+    </main>
+
+    <footer class="composer">
+      <div class="composer-box">
+        <textarea id="input" rows="1" placeholder="پیام خود را بنویسید… (Enter برای ارسال، Shift+Enter برای خط جدید)"></textarea>
+        <button id="send" class="btn btn-primary">ارسال</button>
+      </div>
+      <div class="hint">
+        <span id="status" class="status">آماده</span>
+        <span class="sep">•</span>
+        <a class="link" href="/health" target="_blank" rel="noopener">وضعیت سرویس</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
